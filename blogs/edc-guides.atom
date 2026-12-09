@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Mighty Oak Supply Co.: EDC Guides</title>
+  <link href="https://mightyoaksupply.com/blogs/edc-guides/"/>
+  <link rel="self" href="https://mightyoaksupply.com/blogs/edc-guides.atom"/>
+  <id>https://mightyoaksupply.com/blogs/edc-guides/</id>
+  <updated>2026-12-09T12:00:00Z</updated>
+  <author><name>Mighty Oak Supply Co.</name></author>
+  <entry>
+    <title>High-CRI Flashlights: What CRI and R9 Actually Tell You</title>
+    <link href="https://mightyoaksupply.com/blogs/edc-guides/high-cri-flashlights-cri-r9"/>
+    <id>https://mightyoaksupply.com/blogs/edc-guides/high-cri-flashlights-cri-r9</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary>CRI, R9, and color temperature answer different questions. Learn which claims to check and when a color-focused pocket light is worth considering.</summary>
+  </entry>
+  <entry>
+    <title>Zippo Butane Insert Compatibility: Which Cases Fit?</title>
+    <link href="https://mightyoaksupply.com/blogs/edc-guides/zippo-butane-insert-case-compatibility"/>
+    <id>https://mightyoaksupply.com/blogs/edc-guides/zippo-butane-insert-case-compatibility</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary>A Zippo name on both parts does not guarantee a fit. Compare Classic, Armor, Slim, 1935 and 1941 Replica cases, then choose a compatible flame type.</summary>
+  </entry>
+  <entry>
+    <title>Flashlight Lockout: Stop Your EDC Light Turning On in Your Pocket</title>
+    <link href="https://mightyoaksupply.com/blogs/edc-guides/edc-flashlight-lockout-pocket"/>
+    <id>https://mightyoaksupply.com/blogs/edc-guides/edc-flashlight-lockout-pocket</id>
+    <updated>2026-12-09T12:00:00Z</updated>
+    <summary>Turning a flashlight off is not the same as locking it. Learn how full and partial lockout differ, use the TINI3 and Baton 4 controls correctly, and build a carry routine that protects the switch.</summary>
+  </entry>
+</feed>

@@ -1,12 +1,14 @@
-# mightyoaksupply.com redirect
+# mightyoaksupply.com
 
-mightyoaksupply.com was retired on 2026-11-13. GitHub Pages serves this repo on the domain with HTTPS, and every page sends visitors to https://www.youtube.com/@MightyOakSupply:
-- `index.html` handles the home page.
-- `404.html` catches every other path, so old article links land on the channel too.
+Mighty Oak Supply Co.'s EDC guide site: a blog and recommendation site only, with Amazon affiliate links. Mighty Oak sells nothing.
+
+- GitHub Pages serves this repo on the domain with HTTPS. Every file here is generated: don't edit them by hand.
+- Sources, build and checks live on the Mac mini at `~/Documents/Codex/Mighty-Oak/site/` (see `SITE.md` there). Build with `tools/build.py`, check with `tools/check.py`, then commit and push.
+- Guides keep their old Shopify URLs: `/blogs/edc-guides/<handle>`. Feed: `/blogs/edc-guides.atom`.
 
 DNS for mightyoaksupply.com is at Namecheap:
 - `@` has four A records pointing at GitHub Pages: 185.199.108.153, 185.199.109.153, 185.199.110.153 and 185.199.111.153.
 - `www` is a CNAME to mightyoaksupply.github.io.
 - Email (Namecheap Private Email) and the TXT records are separate. Don't change them.
 
-Background and undo steps are in `../mightyoak-site-phase2/retirement/README.md`.
+History: from 2026-11-13 to the relaunch, the domain redirected to https://www.youtube.com/@MightyOakSupply (commit 0259023). Reverting to that commit restores the redirect.
