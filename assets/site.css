@@ -28,10 +28,8 @@ img { max-width: 100%; height: auto; }
 /* header */
 .site-header { background: var(--green); color: #fff; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; flex-wrap: wrap; }
-.brand { display: flex; align-items: center; gap: 10px; color: #fff; text-decoration: none; font-weight: 700; letter-spacing: .2px; }
-.brand:hover { color: #fff; }
-.brand-mark { display: inline-grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; background: #f5f4ef; color: var(--green); font-size: 13px; font-weight: 800; }
-.brand-name { font-size: 18px; }
+.brand { display: flex; align-items: center; text-decoration: none; }
+.brand-logo { display: block; height: 52px; width: auto; }
 .nav { display: flex; gap: 18px; flex-wrap: wrap; }
 .nav a { color: #e8eadf; text-decoration: none; font-size: 15px; }
 .nav a:hover { color: #fff; text-decoration: underline; }
@@ -95,7 +93,7 @@ a.amz { font-weight: 600; }
 
 @media (max-width: 600px) {
   body { font-size: 16px; }
-  .brand-name { font-size: 16px; }
+  .brand-logo { height: 42px; }
   .nav { gap: 14px; }
   .hero { padding: 32px 0 28px; }
   th, td { padding: 8px 10px; }
