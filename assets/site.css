@@ -98,3 +98,9 @@ a.amz { font-weight: 600; }
   .hero { padding: 32px 0 28px; }
   th, td { padding: 8px 10px; }
 }
+
+/* Amazon storefront lines */
+.post-store, .page-store { margin-top: 36px; padding: 14px 16px; background: var(--paper); border: 1px solid var(--line); border-left: 4px solid var(--green); border-radius: 6px; font-size: 16px; line-height: 1.55; }
+.post-store + .post-yt { margin-top: 20px; }
+.hero-store { margin: 18px 0 0; font-size: 15px; color: var(--muted); }
+.footer-store a { font-weight: 600; }
